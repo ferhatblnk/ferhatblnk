@@ -23,14 +23,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Contribution snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg?palette=github-light
-            dist/snake-dark.svg?palette=github-dark
-
       - name: 3D contribution calendar
         uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
@@ -51,10 +43,9 @@ jobs:
 
       - name: Collect
         run: |
-          # The snake runs in a container and leaves dist owned by root.
-          sudo mkdir -p dist/3d
-          sudo cp profile-3d-contrib/*.svg dist/3d/ || true
-          sudo cp activity/*.svg dist/ || true
+          mkdir -p dist/3d
+          cp profile-3d-contrib/*.svg dist/3d/ || true
+          cp activity/*.svg dist/ || true
           ls -R dist
 
       - name: Publish to the output branch
