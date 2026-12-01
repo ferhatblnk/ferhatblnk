@@ -45,6 +45,18 @@ to the Angular / React / Flutter clients that consume them.
 
 <br>
 
+## NuGet Packages
+
+| Package | Version | Downloads | What it is |
+| --- | --- | --- | --- |
+| [**SyncLane**](https://www.nuget.org/packages/SyncLane) | ![](https://img.shields.io/nuget/v/SyncLane?style=flat-square&color=004880&label=) | ![](https://img.shields.io/nuget/dt/SyncLane?style=flat-square&color=2EA043&label=) | The engine: sync jobs against external APIs from one PostgreSQL table |
+| [**SyncLane.Http**](https://www.nuget.org/packages/SyncLane.Http) | ![](https://img.shields.io/nuget/v/SyncLane.Http?style=flat-square&color=004880&label=) | ![](https://img.shields.io/nuget/dt/SyncLane.Http?style=flat-square&color=2EA043&label=) | Declarative HTTP recipes: no request code for paged JSON APIs |
+| [**SyncLane.AspNetCore**](https://www.nuget.org/packages/SyncLane.AspNetCore) | ![](https://img.shields.io/nuget/v/SyncLane.AspNetCore?style=flat-square&color=004880&label=) | ![](https://img.shields.io/nuget/dt/SyncLane.AspNetCore?style=flat-square&color=2EA043&label=) | The monitor over HTTP, in the host's OpenAPI document |
+| [**SyncLane.Cli**](https://www.nuget.org/packages/SyncLane.Cli) | ![](https://img.shields.io/nuget/v/SyncLane.Cli?style=flat-square&color=004880&label=) | ![](https://img.shields.io/nuget/dt/SyncLane.Cli?style=flat-square&color=2EA043&label=) | `synclane`: a recipe from a curl, tested in two pages, served to AI assistants over MCP |
+| [**Drydock.Testcontainers.Vault**](https://www.nuget.org/packages/Drydock.Testcontainers.Vault) | ![](https://img.shields.io/nuget/v/Drydock.Testcontainers.Vault?style=flat-square&color=004880&label=) | ![](https://img.shields.io/nuget/dt/Drydock.Testcontainers.Vault?style=flat-square&color=2EA043&label=) | Vault and OpenBao module for Testcontainers for .NET |
+
+<br>
+
 ## Tech Stack
 
 **Languages**
@@ -91,30 +103,38 @@ to the Angular / React / Flutter clients that consume them.
 
 <br>
 
-## Contribution Activity
+## Engineering Metrics & Activity
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/github-metrics.svg" alt="GitHub metrics: activity, community, repositories and languages">
+</p>
 
 <p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/snake-dark.svg">
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/snake.svg">
-    <img
-      alt="Contribution graph animation"
-      src="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/snake.svg"
-      width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/3d/profile-night-rainbow.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/3d/profile-green-animate.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/3d/profile-night-rainbow.svg" alt="Contributions of the last year as a 3D calendar">
   </picture>
 </p>
 
-<br>
-
-## Stats
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/activity-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/activity-light.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/activity-dark.svg" alt="Contributions of the last 30 days">
+  </picture>
+</p>
 
 <p align="center">
-  <img height="165" src="https://gh-readme-stats.vercel.app/api?username=ferhatblnk&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF&rank_icon=github" alt="GitHub stats">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=ferhatblnk&hide_border=true&background=00000000&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&currStreakNum=8B949E&sideNums=8B949E" alt="Commit streak">
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=ferhatblnk&hide_border=true&background=00000000&stroke=30363D&ring=58A6FF&fire=F78166&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&currStreakNum=8B949E&sideNums=8B949E" alt="Commit streak">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/snake.svg">
+    <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/snake.svg" width="100%">
+  </picture>
 </p>
 
 <br>
