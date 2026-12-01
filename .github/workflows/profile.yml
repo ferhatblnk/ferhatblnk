@@ -43,22 +43,11 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 .github/scripts/activity.py --out activity
 
-      # The metrics panel reads more than the workflow's own token may, so it needs a personal
-      # token in the METRICS_TOKEN secret; without one the step is skipped and the rest still runs.
-      - name: Metrics panel
-        if: env.METRICS_TOKEN != ''
-        uses: lowlighter/metrics@v3.34
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: ${{ github.repository_owner }}
-          filename: github-metrics.svg
-          output_action: none
-          template: classic
-          base: header, activity, community, repositories, metadata
-          config_timezone: Europe/Istanbul
-          plugin_languages: yes
-          plugin_languages_details: bytes-size, percentage
-          plugin_languages_limit: 8
+      - name: Metrics card
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/card.py --out activity
 
       - name: Collect
         run: |
@@ -66,7 +55,6 @@ jobs:
           sudo mkdir -p dist/3d
           sudo cp profile-3d-contrib/*.svg dist/3d/ || true
           sudo cp activity/*.svg dist/ || true
-          if [ -f /metrics_renders/github-metrics.svg ]; then sudo cp /metrics_renders/github-metrics.svg dist/; fi
           ls -R dist
 
       - name: Publish to the output branch

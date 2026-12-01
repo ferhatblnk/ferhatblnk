@@ -19,29 +19,43 @@
 
 <br>
 
-## About
+## Engineering Metrics & Activity
 
-Full stack developer focused on **backend architecture** and **API-driven systems**. I build
-multi-tenant SaaS platforms end to end — from PostgreSQL schema design and .NET service layers
-to the Angular / React / Flutter clients that consume them.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/card-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/card-light.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/card-dark.svg" alt="GitHub metrics: activity, community, repositories and languages">
+  </picture>
+</p>
 
-- Designing and shipping **ASP.NET Core** services with Clean Architecture and layered domain boundaries
-- Building **REST / real-time APIs**, background job pipelines and third-party integrations
-- **Relational data modeling** and query performance work on PostgreSQL, MSSQL and MySQL
-- Cross-platform product delivery with **Angular**, **React** and **Flutter**
-- Building open-source tooling for **.NET backends** and **AI coding agents**
-- Currently studying applied **machine learning** and neural networks with Python
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/3d/profile-night-rainbow.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/3d/profile-green-animate.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/3d/profile-night-rainbow.svg" alt="Contributions of the last year as a 3D calendar">
+  </picture>
+</p>
 
-<br>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/activity-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/activity-light.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/activity-dark.svg" alt="Contributions of the last 30 days">
+  </picture>
+</p>
 
-## Open Source
+<p align="center">
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=ferhatblnk&hide_border=true&background=00000000&stroke=30363D&ring=58A6FF&fire=F78166&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&currStreakNum=8B949E&sideNums=8B949E" alt="Commit streak">
+</p>
 
-| Project | What it does |
-| --- | --- |
-| [**SyncLane**](https://github.com/ferhatblnk/synclane) | A small .NET job scheduler for syncing data from external APIs. Every job is one PostgreSQL row: its window, its cursor, its attempts, its error. |
-| [**LogTriage**](https://github.com/ferhatblnk/logtriage) | Turns the errors in Grafana Loki logs into Jira issues: one issue per distinct error, opened automatically, never twice. |
-| [**Drydock.Testcontainers.Vault**](https://github.com/ferhatblnk/drydock-testcontainers-vault) | Vault and OpenBao module for Testcontainers for .NET. Available on [NuGet](https://www.nuget.org/packages/Drydock.Testcontainers.Vault). |
-| [**trimtab**](https://github.com/ferhatblnk/trimtab) | A Claude Code plugin that splits a task into parts and runs each part at the effort it needs. |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/snake.svg">
+    <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/snake.svg" width="100%">
+  </picture>
+</p>
 
 <br>
 
@@ -99,42 +113,6 @@ to the Angular / React / Flutter clients that consume them.
   <img src="https://img.shields.io/badge/Docker-30363D?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker">
   <img src="https://img.shields.io/badge/GitLab%20CI-30363D?style=flat-square&logo=gitlab&logoColor=FC6D26" alt="GitLab CI">
   <img src="https://img.shields.io/badge/Git-30363D?style=flat-square&logo=git&logoColor=F05032" alt="Git">
-</p>
-
-<br>
-
-## Engineering Metrics & Activity
-
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/github-metrics.svg" alt="GitHub metrics: activity, community, repositories and languages">
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/3d/profile-night-rainbow.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/3d/profile-green-animate.svg">
-    <img width="100%" src="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/3d/profile-night-rainbow.svg" alt="Contributions of the last year as a 3D calendar">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/activity-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/activity-light.svg">
-    <img width="100%" src="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/activity-dark.svg" alt="Contributions of the last 30 days">
-  </picture>
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=ferhatblnk&hide_border=true&background=00000000&stroke=30363D&ring=58A6FF&fire=F78166&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&currStreakNum=8B949E&sideNums=8B949E" alt="Commit streak">
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/snake.svg">
-    <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/snake.svg" width="100%">
-  </picture>
 </p>
 
 <br>
