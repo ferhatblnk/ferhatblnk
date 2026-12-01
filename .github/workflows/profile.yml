@@ -38,9 +38,10 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
 
       - name: Activity of the last 30 days
+        continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 .github/scripts/activity.py --out dist
+        run: python3 .github/scripts/activity.py --out activity
 
       # The metrics panel reads more than the workflow's own token may, so it needs a personal
       # token in the METRICS_TOKEN secret; without one the step is skipped and the rest still runs.
@@ -61,8 +62,10 @@ jobs:
 
       - name: Collect
         run: |
-          mkdir -p dist/3d
-          cp profile-3d-contrib/*.svg dist/3d/
+          # The snake runs in a container and leaves dist owned by root.
+          sudo mkdir -p dist/3d
+          sudo cp profile-3d-contrib/*.svg dist/3d/ || true
+          sudo cp activity/*.svg dist/ || true
           if [ -f /metrics_renders/github-metrics.svg ]; then sudo cp /metrics_renders/github-metrics.svg dist/; fi
           ls -R dist
 

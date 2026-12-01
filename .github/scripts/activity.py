@@ -9,6 +9,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import urllib.error
 import urllib.request
 
 DAYS = 30
@@ -37,19 +38,30 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
 """
 
 
-def fetch(login: str, token: str, today: dt.date) -> dict[str, int]:
-    start = today - dt.timedelta(days=DAYS - 1)
+def fail(message: str) -> None:
+    print(f"::error::{message}")
+    raise SystemExit(1)
+
+
+def fetch(login: str, token: str, now: dt.datetime) -> dict[str, int]:
+    start = now.date() - dt.timedelta(days=DAYS - 1)
     body = json.dumps({
         "query": QUERY,
-        "variables": {"login": login, "from": f"{start}T00:00:00Z", "to": f"{today}T23:59:59Z"},
+        "variables": {"login": login, "from": f"{start}T00:00:00Z", "to": now.strftime("%Y-%m-%dT%H:%M:%SZ")},
     }).encode()
     request = urllib.request.Request(
         "https://api.github.com/graphql", data=body,
-        headers={"Authorization": f"bearer {token}", "Content-Type": "application/json"})
-    with urllib.request.urlopen(request, timeout=30) as response:
-        data = json.load(response)
-    if "errors" in data:
-        raise SystemExit(f"GitHub answered with errors: {[e.get('message') for e in data['errors']]}")
+        headers={"Authorization": f"bearer {token}", "Content-Type": "application/json",
+                 "User-Agent": "profile-activity"})
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            data = json.load(response)
+    except urllib.error.HTTPError as error:
+        fail(f"GitHub answered {error.code}: {error.read().decode(errors='replace')[:300]}")
+    if data.get("errors"):
+        fail(f"GitHub answered with errors: {[e.get('message') for e in data['errors']]}")
+    if not data.get("data", {}).get("user"):
+        fail(f"No user called '{login}' was found.")
     weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
     return {day["date"]: day["contributionCount"] for week in weeks for day in week["contributionDays"]}
 
@@ -133,12 +145,15 @@ def main() -> None:
     parser.add_argument("--out", default="dist")
     args = parser.parse_args()
 
-    today = dt.datetime.now(dt.timezone.utc).date()
+    now = dt.datetime.now(dt.timezone.utc)
+    today = now.date()
+    if not args.input and not args.login:
+        fail("No login: pass --login or run in GitHub Actions.")
     if args.input:
         with open(args.input) as file:
             calendar = json.load(file)
     else:
-        calendar = fetch(args.login, os.environ["GITHUB_TOKEN"], today)
+        calendar = fetch(args.login, os.environ.get("GITHUB_TOKEN", ""), now)
 
     days = [(d, calendar.get(d.isoformat(), 0))
             for d in (today - dt.timedelta(days=DAYS - 1 - i) for i in range(DAYS))]
