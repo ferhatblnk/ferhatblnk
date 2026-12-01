@@ -41,6 +41,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 .github/scripts/card.py --out activity
 
+      - name: Toolbox card
+        run: python3 .github/scripts/stack.py --out activity
+
       - name: Collect
         run: |
           mkdir -p dist/3d

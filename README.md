@@ -42,48 +42,14 @@
 
 <br>
 
-## Tech Stack
+## Engineering Toolbox
 
-**Languages**
-
-<p>
-  <img src="https://img.shields.io/badge/C%23-30363D?style=flat-square&logo=csharp&logoColor=A179DC" alt="C#">
-  <img src="https://img.shields.io/badge/TypeScript-30363D?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-30363D?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Dart-30363D?style=flat-square&logo=dart&logoColor=0175C2" alt="Dart">
-  <img src="https://img.shields.io/badge/Python-30363D?style=flat-square&logo=python&logoColor=3776AB" alt="Python">
-  <img src="https://img.shields.io/badge/SQL-30363D?style=flat-square&logo=databricks&logoColor=E0E0E0" alt="SQL">
-</p>
-
-**Backend**
-
-<p>
-  <img src="https://img.shields.io/badge/.NET-30363D?style=flat-square&logo=dotnet&logoColor=512BD4" alt=".NET">
-  <img src="https://img.shields.io/badge/ASP.NET%20Core-30363D?style=flat-square&logo=dotnet&logoColor=512BD4" alt="ASP.NET Core">
-  <img src="https://img.shields.io/badge/Entity%20Framework-30363D?style=flat-square&logo=nuget&logoColor=004880" alt="Entity Framework">
-  <img src="https://img.shields.io/badge/SignalR-30363D?style=flat-square&logo=signal&logoColor=3A76F0" alt="SignalR">
-  <img src="https://img.shields.io/badge/REST%20APIs-30363D?style=flat-square&logo=openapiinitiative&logoColor=6BA539" alt="REST APIs">
-</p>
-
-**Frontend & Mobile**
-
-<p>
-  <img src="https://img.shields.io/badge/Angular-30363D?style=flat-square&logo=angular&logoColor=DD0031" alt="Angular">
-  <img src="https://img.shields.io/badge/React-30363D?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Flutter-30363D?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter">
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-30363D?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS">
-</p>
-
-**Data & Infrastructure**
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-30363D?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MSSQL-30363D?style=flat-square&logo=microsoftsqlserver&logoColor=CC2927" alt="MSSQL">
-  <img src="https://img.shields.io/badge/MySQL-30363D?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL">
-  <img src="https://img.shields.io/badge/Redis-30363D?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis">
-  <img src="https://img.shields.io/badge/Docker-30363D?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker">
-  <img src="https://img.shields.io/badge/GitLab%20CI-30363D?style=flat-square&logo=gitlab&logoColor=FC6D26" alt="GitLab CI">
-  <img src="https://img.shields.io/badge/Git-30363D?style=flat-square&logo=git&logoColor=F05032" alt="Git">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/stack-light.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/stack-dark.svg" alt="Engineering toolbox: backend and architecture, integrations and background work, data, quality and delivery, observability, frontend and mobile, and AI tooling, with the tools used for each">
+  </picture>
 </p>
 
 <br>
