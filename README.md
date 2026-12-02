@@ -1,6 +1,6 @@
 <p align="center">
-  Software engineer building multi-tenant .NET services and the integrations behind them,<br>
-  from Amazon, Walmart and Shopify to ShipStation and EasyPost.
+  Software engineer building multi-tenant .NET services and the integrations behind them:<br>
+  Amazon, Walmart, Shopify, ShipStation, EasyPost and many more.
 </p>
 
 <p align="center">
