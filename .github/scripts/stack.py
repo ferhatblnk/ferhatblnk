@@ -54,7 +54,7 @@ AREAS = [
       ("GitHub Actions", "#2088FF"), ("GitLab CI", "#FC6D26"), ("Docker", "#2496ED"), ("NuGet", "#004880")]),
     ("📊", "Observability", "Knowing what a system does before a user reports it.",
      [("OpenTelemetry", "#F5A800"), ("Grafana Loki", "#F46800"), ("Health checks", "#8B949E"),
-      ("Metrics & traces", "#8B949E"), ("Jira automation", "#0052CC")]),
+      ("Metrics & traces", "#8B949E"), ("Jira automation", "#0052CC"), ("In-house monitoring platform", "#58A6FF")]),
     ("🖥️", "Frontend & mobile", "The clients that use those APIs.",
      [("TypeScript", "#3178C6"), ("Angular", "#DD0031"), ("React", "#61DAFB"), ("Flutter", "#02569B"),
       ("Dart", "#0175C2"), ("Tailwind CSS", "#06B6D4")]),

@@ -24,10 +24,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=ferhatblnk&hide_border=true&background=00000000&stroke=30363D&ring=58A6FF&fire=F78166&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&currStreakNum=8B949E&sideNums=8B949E" alt="Commit streak">
-</p>
-
 <br>
 
 ## NuGet Packages
