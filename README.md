@@ -1,3 +1,15 @@
+<p align="center">
+  Software engineer building multi-tenant .NET services and the integrations behind them,<br>
+  from Amazon, Walmart and Shopify to ShipStation and EasyPost.
+</p>
+
+<p align="center">
+  Author of the official <a href="https://www.nuget.org/packages/Testcontainers.Vault">Testcontainers.Vault</a> module
+  and of <a href="https://github.com/synclane-dev/synclane">SyncLane</a>.
+</p>
+
+<br>
+
 ## Engineering Metrics & Activity
 
 <p align="center">

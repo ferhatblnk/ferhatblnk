@@ -28,15 +28,14 @@ def text_width(text: str) -> float:
             width += 7.0
         else:
             width += 6.9
-    return width
+    return width * 0.97
 
 AREAS = [
     ("⚙️", "Backend & architecture", "Services that stay correct as load, tenants and teams grow.",
      [("C#", "#9B4F96"), (".NET", "#512BD4"), ("ASP.NET Core", "#512BD4"), ("EF Core", "#68217A"),
       ("SignalR", "#3A76F0"), ("Clean Architecture", "#8B949E"), ("DDD", "#8B949E"), ("Multi-tenant SaaS", "#8B949E")]),
     ("🔄", "Integrations & background work", "Third-party APIs synced reliably: history, refreshes, retries.",
-     [("REST", "#6BA539"), ("GraphQL", "#E10098"), ("Webhooks", "#F78166"), ("OAuth 2.0", "#EB5424"),
-      ("Background jobs", "#8B949E"), ("Rate limiting", "#8B949E"), ("Idempotent sync", "#8B949E"),
+     [("GraphQL", "#E10098"), ("Webhooks", "#F78166"), ("OAuth 2.0", "#EB5424"), ("Idempotent sync", "#8B949E"),
       ("SyncLane", "#2DD4BF")]),
     ("🛒", "Commerce & business integrations",
      "Built and run in production: orders, inventory, labels, tracking, CRM and calls.",
@@ -45,7 +44,7 @@ AREAS = [
       ("Quo", "#7C3AED")]),
     ("🗄️", "Data", "Schemas, queries and the indexes behind them.",
      [("PostgreSQL", "#4169E1"), ("SQL Server", "#CC2927"), ("MySQL", "#4479A1"), ("Redis", "#FF4438"),
-      ("PgBouncer", "#336791"), ("Query tuning", "#8B949E"), ("Migrations", "#8B949E")]),
+      ("PgBouncer", "#336791")]),
     ("🧪", "Quality & delivery",
      "Unit, integration, architecture, snapshot and property-based tests against real databases, shipped by pipelines.",
      [("xUnit v3", "#5E1F87"), ("NSubstitute", "#2E8B57"), ("AwesomeAssertions", "#E8A33D"),
@@ -53,8 +52,8 @@ AREAS = [
       ("NetArchTest (architecture)", "#8B949E"), ("Bogus", "#8B949E"), ("Coverlet", "#8B949E"),
       ("GitHub Actions", "#2088FF"), ("GitLab CI", "#FC6D26"), ("Docker", "#2496ED"), ("NuGet", "#004880")]),
     ("📊", "Observability", "Knowing what a system does before a user reports it.",
-     [("OpenTelemetry", "#F5A800"), ("Grafana Loki", "#F46800"), ("Health checks", "#8B949E"),
-      ("Metrics & traces", "#8B949E"), ("Jira automation", "#0052CC"), ("In-house monitoring platform", "#58A6FF")]),
+     [("OpenTelemetry", "#F5A800"), ("Grafana Loki", "#F46800"), ("Jira automation", "#0052CC"),
+      ("In-house monitoring platform", "#58A6FF")]),
     ("🖥️", "Frontend & mobile", "The clients that use those APIs.",
      [("TypeScript", "#3178C6"), ("Angular", "#DD0031"), ("React", "#61DAFB"), ("Flutter", "#02569B"),
       ("Dart", "#0175C2"), ("Tailwind CSS", "#06B6D4")]),
@@ -74,12 +73,12 @@ THEMES = {
 def layout(tags: list[tuple[str, str]]) -> list[list[tuple[str, str, float]]]:
     rows, row, x = [], [], LEFT
     for name, colour in tags:
-        width = 34 + text_width(name)
+        width = 30 + text_width(name)
         if row and x + width > WIDTH - RIGHT:
             rows.append(row)
             row, x = [], LEFT
         row.append((name, colour, width))
-        x += width + 8
+        x += width + 7
     rows.append(row)
     return rows
 
@@ -91,18 +90,18 @@ def render(theme: dict[str, str]) -> str:
         if index:
             body.append(f'<line x1="32" y1="{y - 18}" x2="{WIDTH - 32}" y2="{y - 18}" stroke="{theme["rule"]}"/>')
         body.append(f'<text x="{LEFT}" y="{y}" class="head">{icon} {e(title)}</text>')
-        body.append(f'<text x="{LEFT}" y="{y + 20}" class="purpose">{e(purpose)}</text>')
-        y += 34
+        body.append(f'<text x="{LEFT}" y="{y + 19}" class="purpose">{e(purpose)}</text>')
+        y += 31
         for row in layout(tags):
             x = LEFT
             for name, colour, width in row:
-                body.append(f'<rect x="{x:.1f}" y="{y}" width="{width:.1f}" height="24" rx="12" fill="{theme["tag"]}" '
+                body.append(f'<rect x="{x:.1f}" y="{y}" width="{width:.1f}" height="21" rx="10.5" fill="{theme["tag"]}" '
                             f'stroke="{theme["tag_border"]}"/>')
-                body.append(f'<circle cx="{x + 14:.1f}" cy="{y + 12}" r="4.5" fill="{colour}"/>')
-                body.append(f'<text x="{x + 24:.1f}" y="{y + 16.5}" class="tag">{e(name)}</text>')
-                x += width + 8
-            y += 32
-        y += 30
+                body.append(f'<circle cx="{x + 12:.1f}" cy="{y + 10.5}" r="4" fill="{colour}"/>')
+                body.append(f'<text x="{x + 21:.1f}" y="{y + 14.5}" class="tag">{e(name)}</text>')
+                x += width + 7
+            y += 28
+        y += 26
     height = y - 6
     head = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{height}" viewBox="0 0 {WIDTH} {height}" '
@@ -112,8 +111,8 @@ def render(theme: dict[str, str]) -> str:
         f".title{{font-size:15px;font-weight:700;letter-spacing:1px;fill:{theme['title']}}}",
         f".sub{{font-size:12.5px;fill:{theme['text']}}}",
         f".head{{font-size:14px;font-weight:700;fill:{theme['head']}}}",
-        f".purpose{{font-size:12.5px;fill:{theme['text']}}}",
-        f".tag{{font-size:12.5px;fill:{theme['tag_text']}}}",
+        f".purpose{{font-size:12px;fill:{theme['text']}}}",
+        f".tag{{font-size:11.5px;fill:{theme['tag_text']}}}",
         "</style>",
         f'<rect x="1" y="1" width="{WIDTH - 2}" height="{height - 2}" rx="14" fill="{theme["bg"]}" '
         f'stroke="{theme["border"]}" stroke-width="1.5"/>',
