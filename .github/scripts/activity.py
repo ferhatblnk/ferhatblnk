@@ -111,8 +111,8 @@ def render(days: list[tuple[dt.date, int]], theme: dict[str, str]) -> str:
         "@keyframes draw{to{stroke-dashoffset:0}}@keyframes show{to{opacity:1}}",
         "</style>",
         "</defs>",
-        f'<rect x="0.5" y="0.5" width="{WIDTH - 1}" height="{HEIGHT - 1}" rx="10" '
-        f'fill="{theme["bg"]}" stroke="{theme["border"]}"/>',
+        f'<rect x="1" y="1" width="{WIDTH - 2}" height="{HEIGHT - 2}" rx="14" '
+        f'fill="{theme["bg"]}" stroke="{theme["border"]}" stroke-width="1.5"/>',
         f'<text x="{LEFT}" y="34" class="title">ACTIVITY · LAST {DAYS} DAYS</text>',
         f'<text x="{LEFT}" y="54" class="sub">{total} contributions   ·   {total / len(days):.1f} a day   ·   '
         f'busiest day {peak}   ·   active on {active} of {len(days)} days</text>',

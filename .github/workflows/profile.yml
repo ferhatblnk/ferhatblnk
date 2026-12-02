@@ -44,11 +44,15 @@ jobs:
       - name: Toolbox card
         run: python3 .github/scripts/stack.py --out activity
 
+      - name: NuGet card
+        run: python3 .github/scripts/nuget.py --out activity
+
       - name: Collect
         run: |
           mkdir -p dist/3d
           cp profile-3d-contrib/*.svg dist/3d/ || true
           cp activity/*.svg dist/ || true
+          python3 .github/scripts/frame.py --dir dist/3d
           ls -R dist
 
       - name: Publish to the output branch

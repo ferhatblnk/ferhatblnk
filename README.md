@@ -32,14 +32,24 @@
 
 ## NuGet Packages
 
-| Package | Version | Downloads | What it is |
-| --- | --- | --- | --- |
-| [**Testcontainers.Vault**](https://www.nuget.org/packages/Testcontainers.Vault) | ![](https://img.shields.io/nuget/v/Testcontainers.Vault?style=flat-square&color=004880&label=) | ![](https://img.shields.io/nuget/dt/Testcontainers.Vault?style=flat-square&color=2EA043&label=) | The official Vault module of [Testcontainers for .NET](https://github.com/testcontainers/testcontainers-dotnet). I wrote it ([#1801](https://github.com/testcontainers/testcontainers-dotnet/pull/1801)) |
-| [**SyncLane**](https://www.nuget.org/packages/SyncLane) | ![](https://img.shields.io/nuget/v/SyncLane?style=flat-square&color=004880&label=) | ![](https://img.shields.io/nuget/dt/SyncLane?style=flat-square&color=2EA043&label=) | The engine: sync jobs against external APIs from one PostgreSQL table |
-| [**SyncLane.Http**](https://www.nuget.org/packages/SyncLane.Http) | ![](https://img.shields.io/nuget/v/SyncLane.Http?style=flat-square&color=004880&label=) | ![](https://img.shields.io/nuget/dt/SyncLane.Http?style=flat-square&color=2EA043&label=) | Declarative HTTP recipes: no request code for paged JSON APIs |
-| [**SyncLane.AspNetCore**](https://www.nuget.org/packages/SyncLane.AspNetCore) | ![](https://img.shields.io/nuget/v/SyncLane.AspNetCore?style=flat-square&color=004880&label=) | ![](https://img.shields.io/nuget/dt/SyncLane.AspNetCore?style=flat-square&color=2EA043&label=) | The monitor over HTTP, in the host's OpenAPI document |
-| [**SyncLane.Cli**](https://www.nuget.org/packages/SyncLane.Cli) | ![](https://img.shields.io/nuget/v/SyncLane.Cli?style=flat-square&color=004880&label=) | ![](https://img.shields.io/nuget/dt/SyncLane.Cli?style=flat-square&color=2EA043&label=) | `synclane`: a recipe from a curl, tested in two pages, served to AI assistants over MCP |
-| [**Drydock.Testcontainers.Vault**](https://www.nuget.org/packages/Drydock.Testcontainers.Vault) | ![](https://img.shields.io/nuget/v/Drydock.Testcontainers.Vault?style=flat-square&color=004880&label=) | ![](https://img.shields.io/nuget/dt/Drydock.Testcontainers.Vault?style=flat-square&color=2EA043&label=) | The community module Testcontainers.Vault grew from. Deprecated in its favour, still the option for OpenBao |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/nuget-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/nuget-light.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/ferhatblnk/ferhatblnk/output/nuget-dark.svg" alt="NuGet packages: Testcontainers.Vault, the official Vault module of Testcontainers for .NET that I wrote, the SyncLane packages and Drydock.Testcontainers.Vault, with their latest versions and downloads">
+  </picture>
+</p>
+
+<p align="center">
+  <sub>
+    <a href="https://www.nuget.org/packages/Testcontainers.Vault">Testcontainers.Vault</a> ·
+    <a href="https://www.nuget.org/packages/SyncLane">SyncLane</a> ·
+    <a href="https://www.nuget.org/packages/SyncLane.Http">SyncLane.Http</a> ·
+    <a href="https://www.nuget.org/packages/SyncLane.AspNetCore">SyncLane.AspNetCore</a> ·
+    <a href="https://www.nuget.org/packages/SyncLane.Cli">SyncLane.Cli</a> ·
+    <a href="https://www.nuget.org/packages/Drydock.Testcontainers.Vault">Drydock.Testcontainers.Vault</a>
+  </sub>
+</p>
 
 <br>
 
