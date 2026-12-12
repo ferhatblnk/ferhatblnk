@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="280" viewBox="0 0 840 280" role="img" aria-label="Contributions over the last 30 days: 369 in all, 57 on the busiest day">
+<defs>
+<linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#58A6FF" stop-opacity="0.45"/><stop offset="100%" stop-color="#58A6FF" stop-opacity="0.02"/></linearGradient>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.title{font-size:15px;font-weight:700;letter-spacing:1px;fill:#58A6FF}
+.sub{font-size:12px;fill:#8B949E}
+.axis{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10.5px;fill:#8B949E}
+.line{fill:none;stroke:#58A6FF;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:2000;stroke-dashoffset:2000;animation:draw 2.2s ease-out forwards}
+.area{opacity:0;animation:show 1.2s ease-out 0.8s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes show{to{opacity:1}}
+</style>
+</defs>
+<rect x="1" y="1" width="838" height="278" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+<text x="60" y="34" class="title">ACTIVITY · LAST 30 DAYS</text>
+<text x="60" y="54" class="sub">369 contributions   ·   12.3 a day   ·   busiest day 57   ·   active on 19 of 30 days</text>
+<line x1="60" y1="236.0" x2="810" y2="236.0" stroke="#21262D"/>
+<text x="50" y="240.0" text-anchor="end" class="axis">0</text>
+<line x1="60" y1="196.0" x2="810" y2="196.0" stroke="#21262D"/>
+<text x="50" y="200.0" text-anchor="end" class="axis">15</text>
+<line x1="60" y1="156.0" x2="810" y2="156.0" stroke="#21262D"/>
+<text x="50" y="160.0" text-anchor="end" class="axis">30</text>
+<line x1="60" y1="116.0" x2="810" y2="116.0" stroke="#21262D"/>
+<text x="50" y="120.0" text-anchor="end" class="axis">45</text>
+<line x1="60" y1="76.0" x2="810" y2="76.0" stroke="#21262D"/>
+<text x="50" y="80.0" text-anchor="end" class="axis">60</text>
+<text x="60.0" y="256" text-anchor="middle" class="axis">Nov 13</text>
+<text x="189.3" y="256" text-anchor="middle" class="axis">Nov 18</text>
+<text x="318.6" y="256" text-anchor="middle" class="axis">Nov 23</text>
+<text x="447.9" y="256" text-anchor="middle" class="axis">Nov 28</text>
+<text x="577.2" y="256" text-anchor="middle" class="axis">Dec 3</text>
+<text x="706.6" y="256" text-anchor="middle" class="axis">Dec 8</text>
+<text x="810.0" y="256" text-anchor="middle" class="axis">Dec 12</text>
+<polygon class="area" points="60,236 60.0,236.0 85.9,236.0 111.7,236.0 137.6,236.0 163.4,201.3 189.3,84.0 215.2,177.3 241.0,198.7 266.9,236.0 292.8,236.0 318.6,188.0 344.5,212.0 370.3,129.3 396.2,212.0 422.1,225.3 447.9,236.0 473.8,236.0 499.7,217.3 525.5,94.7 551.4,182.7 577.2,225.3 603.1,230.7 629.0,236.0 654.8,236.0 680.7,153.3 706.6,209.3 732.4,212.0 758.3,129.3 784.1,217.3 810.0,236.0 810.0,236" fill="url(#fill)"/>
+<polyline class="line" points="60.0,236.0 85.9,236.0 111.7,236.0 137.6,236.0 163.4,201.3 189.3,84.0 215.2,177.3 241.0,198.7 266.9,236.0 292.8,236.0 318.6,188.0 344.5,212.0 370.3,129.3 396.2,212.0 422.1,225.3 447.9,236.0 473.8,236.0 499.7,217.3 525.5,94.7 551.4,182.7 577.2,225.3 603.1,230.7 629.0,236.0 654.8,236.0 680.7,153.3 706.6,209.3 732.4,212.0 758.3,129.3 784.1,217.3 810.0,236.0"/>
+<circle cx="163.4" cy="201.3" r="2.6" fill="#C9D1D9"/>
+<circle cx="189.3" cy="84.0" r="2.6" fill="#C9D1D9"/>
+<circle cx="215.2" cy="177.3" r="2.6" fill="#C9D1D9"/>
+<circle cx="241.0" cy="198.7" r="2.6" fill="#C9D1D9"/>
+<circle cx="318.6" cy="188.0" r="2.6" fill="#C9D1D9"/>
+<circle cx="344.5" cy="212.0" r="2.6" fill="#C9D1D9"/>
+<circle cx="370.3" cy="129.3" r="2.6" fill="#C9D1D9"/>
+<circle cx="396.2" cy="212.0" r="2.6" fill="#C9D1D9"/>
+<circle cx="422.1" cy="225.3" r="2.6" fill="#C9D1D9"/>
+<circle cx="499.7" cy="217.3" r="2.6" fill="#C9D1D9"/>
+<circle cx="525.5" cy="94.7" r="2.6" fill="#C9D1D9"/>
+<circle cx="551.4" cy="182.7" r="2.6" fill="#C9D1D9"/>
+<circle cx="577.2" cy="225.3" r="2.6" fill="#C9D1D9"/>
+<circle cx="603.1" cy="230.7" r="2.6" fill="#C9D1D9"/>
+<circle cx="680.7" cy="153.3" r="2.6" fill="#C9D1D9"/>
+<circle cx="706.6" cy="209.3" r="2.6" fill="#C9D1D9"/>
+<circle cx="732.4" cy="212.0" r="2.6" fill="#C9D1D9"/>
+<circle cx="758.3" cy="129.3" r="2.6" fill="#C9D1D9"/>
+<circle cx="784.1" cy="217.3" r="2.6" fill="#C9D1D9"/>
+<circle cx="189.3" cy="84.0" r="5" fill="none" stroke="#F78166" stroke-width="2"/>
+</svg>

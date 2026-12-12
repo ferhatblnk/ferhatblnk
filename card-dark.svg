@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430" role="img" aria-label="GitHub metrics of Ferhat Talha BULANIK">
+<defs><clipPath id="avatar"><circle cx="66" cy="60" r="26"/></clipPath><style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.name{font-size:20px;font-weight:700;fill:#58A6FF}
+.sub{font-size:12.5px;fill:#8B949E}
+.head{font-size:14px;font-weight:700;fill:#2DD4BF}
+.label{font-size:13px;fill:#C9D1D9}
+.value{font-size:13px;font-weight:700;fill:#F0F6FC}
+.legend{font-size:12.5px;fill:#C9D1D9}
+.bar{transform-origin:left;animation:grow 1.4s ease-out both}@keyframes grow{from{transform:scaleX(0)}}
+</style></defs>
+<rect x="1" y="1" width="838" height="428" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+<circle cx="66" cy="60" r="28.5" fill="none" stroke="#58A6FF" stroke-width="2"/>
+<image href="data:image/jpeg;base64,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" x="40" y="34" width="52" height="52" clip-path="url(#avatar)"/>
+<text x="108" y="56" class="name">Ferhat Talha BULANIK</text>
+<text x="108" y="78" class="sub">Joined GitHub 6 years ago  ·  Followed by 273 users</text>
+<rect x="607" y="38" width="11" height="11" rx="2.5" fill="#161B22"/>
+<rect x="621" y="38" width="11" height="11" rx="2.5" fill="#161B22"/>
+<rect x="635" y="38" width="11" height="11" rx="2.5" fill="#26A641"/>
+<rect x="649" y="38" width="11" height="11" rx="2.5" fill="#39D353"/>
+<rect x="663" y="38" width="11" height="11" rx="2.5" fill="#39D353"/>
+<rect x="677" y="38" width="11" height="11" rx="2.5" fill="#26A641"/>
+<rect x="691" y="38" width="11" height="11" rx="2.5" fill="#161B22"/>
+<rect x="705" y="38" width="11" height="11" rx="2.5" fill="#161B22"/>
+<rect x="719" y="38" width="11" height="11" rx="2.5" fill="#26A641"/>
+<rect x="733" y="38" width="11" height="11" rx="2.5" fill="#006D32"/>
+<rect x="747" y="38" width="11" height="11" rx="2.5" fill="#39D353"/>
+<rect x="761" y="38" width="11" height="11" rx="2.5" fill="#006D32"/>
+<rect x="775" y="38" width="11" height="11" rx="2.5" fill="#006D32"/>
+<rect x="789" y="38" width="11" height="11" rx="2.5" fill="#161B22"/>
+<rect x="607" y="52" width="11" height="11" rx="2.5" fill="#161B22"/>
+<rect x="621" y="52" width="11" height="11" rx="2.5" fill="#006D32"/>
+<rect x="635" y="52" width="11" height="11" rx="2.5" fill="#39D353"/>
+<rect x="649" y="52" width="11" height="11" rx="2.5" fill="#39D353"/>
+<rect x="663" y="52" width="11" height="11" rx="2.5" fill="#006D32"/>
+<rect x="677" y="52" width="11" height="11" rx="2.5" fill="#0E4429"/>
+<rect x="691" y="52" width="11" height="11" rx="2.5" fill="#161B22"/>
+<rect x="705" y="52" width="11" height="11" rx="2.5" fill="#161B22"/>
+<rect x="719" y="52" width="11" height="11" rx="2.5" fill="#39D353"/>
+<rect x="733" y="52" width="11" height="11" rx="2.5" fill="#26A641"/>
+<rect x="747" y="52" width="11" height="11" rx="2.5" fill="#006D32"/>
+<rect x="761" y="52" width="11" height="11" rx="2.5" fill="#39D353"/>
+<rect x="775" y="52" width="11" height="11" rx="2.5" fill="#006D32"/>
+<rect x="789" y="52" width="11" height="11" rx="2.5" fill="#161B22"/>
+<text x="800" y="82" text-anchor="end" class="sub">Contributed to 16 repos</text>
+<line x1="32" y1="108" x2="808" y2="108" stroke="#21262D"/>
+<text x="40" y="140" class="head">📈 Activity</text>
+<text x="40" y="168" class="label">Commits</text>
+<text x="265" y="168" text-anchor="end" class="value">4,150</text>
+<text x="40" y="192" class="label">Pull requests reviewed</text>
+<text x="265" y="192" text-anchor="end" class="value">0</text>
+<text x="40" y="216" class="label">Pull requests opened</text>
+<text x="265" y="216" text-anchor="end" class="value">104</text>
+<text x="40" y="240" class="label">Issues opened</text>
+<text x="265" y="240" text-anchor="end" class="value">2</text>
+<text x="302" y="140" class="head">👥 Community</text>
+<text x="302" y="168" class="label">Followers</text>
+<text x="527" y="168" text-anchor="end" class="value">273</text>
+<text x="302" y="192" class="label">Following</text>
+<text x="527" y="192" text-anchor="end" class="value">397</text>
+<text x="302" y="216" class="label">Starred repositories</text>
+<text x="527" y="216" text-anchor="end" class="value">11</text>
+<text x="302" y="240" class="label">Contributions this year</text>
+<text x="527" y="240" text-anchor="end" class="value">2,471</text>
+<text x="564" y="140" class="head">📦 Repositories</text>
+<text x="564" y="168" class="label">Public repositories</text>
+<text x="789" y="168" text-anchor="end" class="value">11</text>
+<text x="564" y="192" class="label">Disk usage</text>
+<text x="789" y="192" text-anchor="end" class="value">49.3 MB</text>
+<text x="564" y="216" class="label">Stargazers</text>
+<text x="789" y="216" text-anchor="end" class="value">13</text>
+<text x="564" y="240" class="label">Forks</text>
+<text x="789" y="240" text-anchor="end" class="value">1</text>
+<line x1="32" y1="276" x2="808" y2="276" stroke="#21262D"/>
+<text x="40" y="308" class="head">⚡ Most used languages</text>
+<rect x="40" y="322" width="760" height="12" rx="6" fill="#21262D"/>
+<clipPath id="track"><rect x="40" y="322" width="760" height="12" rx="6"/></clipPath>
+<g clip-path="url(#track)" class="bar">
+<rect x="40.0" y="322" width="578.8" height="12" fill="#7355dd"/>
+<rect x="618.2" y="322" width="97.4" height="12" fill="#f1e05a"/>
+<rect x="714.9" y="322" width="57.3" height="12" fill="#3178c6"/>
+<rect x="771.6" y="322" width="24.9" height="12" fill="#663399"/>
+<rect x="795.9" y="322" width="2.7" height="12" fill="#384d54"/>
+<rect x="798.1" y="322" width="2.3" height="12" fill="#89e051"/>
+</g>
+<circle cx="45" cy="362" r="5" fill="#7355dd"/>
+<text x="58" y="366" class="legend">C# <tspan font-weight="700">(76.1%)</tspan></text>
+<circle cx="307" cy="362" r="5" fill="#f1e05a"/>
+<text x="320" y="366" class="legend">JavaScript <tspan font-weight="700">(12.7%)</tspan></text>
+<circle cx="569" cy="362" r="5" fill="#3178c6"/>
+<text x="582" y="366" class="legend">TypeScript <tspan font-weight="700">(7.5%)</tspan></text>
+<circle cx="45" cy="390" r="5" fill="#663399"/>
+<text x="58" y="394" class="legend">CSS <tspan font-weight="700">(3.2%)</tspan></text>
+<circle cx="307" cy="390" r="5" fill="#384d54"/>
+<text x="320" y="394" class="legend">Dockerfile <tspan font-weight="700">(0.3%)</tspan></text>
+<circle cx="569" cy="390" r="5" fill="#89e051"/>
+<text x="582" y="394" class="legend">Shell <tspan font-weight="700">(0.2%)</tspan></text>
+</svg>

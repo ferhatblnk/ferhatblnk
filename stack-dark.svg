@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="830" viewBox="0 0 840 830" role="img" aria-label="Engineering toolbox: the areas I work in and the tools I use for each">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.title{font-size:15px;font-weight:700;letter-spacing:1px;fill:#58A6FF}
+.sub{font-size:12.5px;fill:#8B949E}
+.head{font-size:14px;font-weight:700;fill:#2DD4BF}
+.purpose{font-size:12px;fill:#8B949E}
+.tag{font-size:11.5px;fill:#C9D1D9}
+</style>
+<rect x="1" y="1" width="838" height="828" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+<text x="40" y="34" class="sub">What I build with, and what each part is for.</text>
+<text x="40" y="72" class="head">⚙️ Backend &amp; architecture</text>
+<text x="40" y="91" class="purpose">Services that stay correct as load, tenants and teams grow.</text>
+<rect x="40.0" y="103" width="46.3" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="52.0" cy="113.5" r="4" fill="#9B4F96"/>
+<text x="61.0" y="117.5" class="tag">C#</text>
+<rect x="93.3" y="103" width="58.2" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="105.3" cy="113.5" r="4" fill="#512BD4"/>
+<text x="114.3" y="117.5" class="tag">.NET</text>
+<rect x="158.5" y="103" width="111.8" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="170.5" cy="113.5" r="4" fill="#512BD4"/>
+<text x="179.5" y="117.5" class="tag">ASP.NET Core</text>
+<rect x="277.3" y="103" width="75.4" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="289.3" cy="113.5" r="4" fill="#68217A"/>
+<text x="298.3" y="117.5" class="tag">EF Core</text>
+<rect x="359.7" y="103" width="73.9" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="371.7" cy="113.5" r="4" fill="#3A76F0"/>
+<text x="380.7" y="117.5" class="tag">SignalR</text>
+<rect x="440.6" y="103" width="133.0" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="452.6" cy="113.5" r="4" fill="#8B949E"/>
+<text x="461.6" y="117.5" class="tag">Clean Architecture</text>
+<rect x="580.6" y="103" width="54.4" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="592.6" cy="113.5" r="4" fill="#8B949E"/>
+<text x="601.6" y="117.5" class="tag">DDD</text>
+<rect x="642.1" y="103" width="132.6" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="654.1" cy="113.5" r="4" fill="#8B949E"/>
+<text x="663.1" y="117.5" class="tag">Multi-tenant SaaS</text>
+<line x1="32" y1="139" x2="808" y2="139" stroke="#21262D"/>
+<text x="40" y="157" class="head">🔄 Integrations &amp; background work</text>
+<text x="40" y="176" class="purpose">Third-party APIs synced reliably: history, refreshes, retries.</text>
+<rect x="40.0" y="188" width="78.3" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="52.0" cy="198.5" r="4" fill="#E10098"/>
+<text x="61.0" y="202.5" class="tag">GraphQL</text>
+<rect x="125.3" y="188" width="86.9" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="137.3" cy="198.5" r="4" fill="#F78166"/>
+<text x="146.3" y="202.5" class="tag">Webhooks</text>
+<rect x="219.2" y="188" width="84.6" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="231.2" cy="198.5" r="4" fill="#EB5424"/>
+<text x="240.2" y="202.5" class="tag">OAuth 2.0</text>
+<rect x="310.9" y="188" width="122.2" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="322.9" cy="198.5" r="4" fill="#8B949E"/>
+<text x="331.9" y="202.5" class="tag">Idempotent sync</text>
+<rect x="440.0" y="188" width="86.5" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="452.0" cy="198.5" r="4" fill="#2DD4BF"/>
+<text x="461.0" y="202.5" class="tag">SyncLane</text>
+<line x1="32" y1="224" x2="808" y2="224" stroke="#21262D"/>
+<text x="40" y="242" class="head">🛒 Commerce &amp; business integrations</text>
+<text x="40" y="261" class="purpose">Built and run in production: orders, inventory, labels, tracking, CRM and calls.</text>
+<rect x="40.0" y="273" width="121.9" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="52.0" cy="283.5" r="4" fill="#FF9900"/>
+<text x="61.0" y="287.5" class="tag">Amazon SP-API</text>
+<rect x="168.9" y="273" width="74.9" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="180.9" cy="283.5" r="4" fill="#0071CE"/>
+<text x="189.9" y="287.5" class="tag">Walmart</text>
+<rect x="250.8" y="273" width="72.5" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="262.8" cy="283.5" r="4" fill="#95BF47"/>
+<text x="271.8" y="287.5" class="tag">Shopify</text>
+<rect x="330.3" y="273" width="102.2" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="342.3" cy="283.5" r="4" fill="#FE2C55"/>
+<text x="351.3" y="287.5" class="tag">TikTok Shop</text>
+<rect x="439.4" y="273" width="94.9" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="451.4" cy="283.5" r="4" fill="#84C341"/>
+<text x="460.4" y="287.5" class="tag">ShipStation</text>
+<rect x="541.3" y="273" width="83.5" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="553.3" cy="283.5" r="4" fill="#3D5AFE"/>
+<text x="562.3" y="287.5" class="tag">EasyPost</text>
+<rect x="631.9" y="273" width="76.9" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="643.9" cy="283.5" r="4" fill="#1E88E5"/>
+<text x="652.9" y="287.5" class="tag">ShipsGo</text>
+<rect x="715.7" y="273" width="76.9" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="727.7" cy="283.5" r="4" fill="#FF7A59"/>
+<text x="736.7" y="287.5" class="tag">HubSpot</text>
+<rect x="40.0" y="301" width="51.5" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="52.0" cy="311.5" r="4" fill="#7C3AED"/>
+<text x="61.0" y="315.5" class="tag">Quo</text>
+<line x1="32" y1="337" x2="808" y2="337" stroke="#21262D"/>
+<text x="40" y="355" class="head">🗄️ Data</text>
+<text x="40" y="374" class="purpose">Schemas, queries and the indexes behind them.</text>
+<rect x="40.0" y="386" width="96.9" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="52.0" cy="396.5" r="4" fill="#4169E1"/>
+<text x="61.0" y="400.5" class="tag">PostgreSQL</text>
+<rect x="143.9" y="386" width="94.0" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="155.9" cy="396.5" r="4" fill="#CC2927"/>
+<text x="164.9" y="400.5" class="tag">SQL Server</text>
+<rect x="244.9" y="386" width="71.2" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="256.9" cy="396.5" r="4" fill="#4479A1"/>
+<text x="265.9" y="400.5" class="tag">MySQL</text>
+<rect x="323.2" y="386" width="62.0" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="335.2" cy="396.5" r="4" fill="#FF4438"/>
+<text x="344.2" y="400.5" class="tag">Redis</text>
+<rect x="392.2" y="386" width="90.2" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="404.2" cy="396.5" r="4" fill="#336791"/>
+<text x="413.2" y="400.5" class="tag">PgBouncer</text>
+<line x1="32" y1="422" x2="808" y2="422" stroke="#21262D"/>
+<text x="40" y="440" class="head">🧪 Quality &amp; delivery</text>
+<text x="40" y="459" class="purpose">Unit, integration, architecture, snapshot and property-based tests against real databases, shipped by pipelines.</text>
+<rect x="40.0" y="471" width="76.4" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="52.0" cy="481.5" r="4" fill="#5E1F87"/>
+<text x="61.0" y="485.5" class="tag">xUnit v3</text>
+<rect x="123.4" y="471" width="94.9" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="135.4" cy="481.5" r="4" fill="#2E8B57"/>
+<text x="144.4" y="485.5" class="tag">NSubstitute</text>
+<rect x="225.3" y="471" width="144.8" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="237.3" cy="481.5" r="4" fill="#E8A33D"/>
+<text x="246.3" y="485.5" class="tag">AwesomeAssertions</text>
+<rect x="377.0" y="471" width="113.5" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="389.0" cy="481.5" r="4" fill="#2E9AFE"/>
+<text x="398.0" y="485.5" class="tag">Testcontainers</text>
+<rect x="497.5" y="471" width="131.6" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="509.5" cy="481.5" r="4" fill="#8B949E"/>
+<text x="518.5" y="485.5" class="tag">Verify (snapshots)</text>
+<rect x="40.0" y="499" width="176.1" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="52.0" cy="509.5" r="4" fill="#8B949E"/>
+<text x="61.0" y="513.5" class="tag">FsCheck (property-based)</text>
+<rect x="223.1" y="499" width="176.4" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="235.1" cy="509.5" r="4" fill="#8B949E"/>
+<text x="244.1" y="513.5" class="tag">NetArchTest (architecture)</text>
+<rect x="406.5" y="499" width="64.9" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="418.5" cy="509.5" r="4" fill="#8B949E"/>
+<text x="427.5" y="513.5" class="tag">Bogus</text>
+<rect x="478.4" y="499" width="76.3" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="490.4" cy="509.5" r="4" fill="#8B949E"/>
+<text x="499.4" y="513.5" class="tag">Coverlet</text>
+<rect x="561.6" y="499" width="113.5" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="573.6" cy="509.5" r="4" fill="#2088FF"/>
+<text x="582.6" y="513.5" class="tag">GitHub Actions</text>
+<rect x="682.2" y="499" width="83.0" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="694.2" cy="509.5" r="4" fill="#FC6D26"/>
+<text x="703.2" y="513.5" class="tag">GitLab CI</text>
+<rect x="40.0" y="527" width="68.7" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="52.0" cy="537.5" r="4" fill="#2496ED"/>
+<text x="61.0" y="541.5" class="tag">Docker</text>
+<rect x="115.7" y="527" width="63.5" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="127.7" cy="537.5" r="4" fill="#004880"/>
+<text x="136.7" y="541.5" class="tag">NuGet</text>
+<line x1="32" y1="563" x2="808" y2="563" stroke="#21262D"/>
+<text x="40" y="581" class="head">📊 Observability</text>
+<text x="40" y="600" class="purpose">Knowing what a system does before a user reports it.</text>
+<rect x="40.0" y="612" width="114.6" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="52.0" cy="622.5" r="4" fill="#F5A800"/>
+<text x="61.0" y="626.5" class="tag">OpenTelemetry</text>
+<rect x="161.6" y="612" width="101.6" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="173.6" cy="622.5" r="4" fill="#F46800"/>
+<text x="182.6" y="626.5" class="tag">Grafana Loki</text>
+<rect x="270.2" y="612" width="117.8" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="282.2" cy="622.5" r="4" fill="#0052CC"/>
+<text x="291.2" y="626.5" class="tag">Jira automation</text>
+<rect x="395.0" y="612" width="192.2" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="407.0" cy="622.5" r="4" fill="#58A6FF"/>
+<text x="416.0" y="626.5" class="tag">In-house monitoring platform</text>
+<line x1="32" y1="648" x2="808" y2="648" stroke="#21262D"/>
+<text x="40" y="666" class="head">🖥️ Frontend &amp; mobile</text>
+<text x="40" y="685" class="purpose">The clients that use those APIs.</text>
+<rect x="40.0" y="697" width="91.1" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="52.0" cy="707.5" r="4" fill="#3178C6"/>
+<text x="61.0" y="711.5" class="tag">TypeScript</text>
+<rect x="138.1" y="697" width="72.5" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="150.1" cy="707.5" r="4" fill="#DD0031"/>
+<text x="159.1" y="711.5" class="tag">Angular</text>
+<rect x="217.6" y="697" width="62.0" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="229.6" cy="707.5" r="4" fill="#61DAFB"/>
+<text x="238.6" y="711.5" class="tag">React</text>
+<rect x="286.6" y="697" width="66.7" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="298.6" cy="707.5" r="4" fill="#02569B"/>
+<text x="307.6" y="711.5" class="tag">Flutter</text>
+<rect x="360.3" y="697" width="52.4" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="372.3" cy="707.5" r="4" fill="#0175C2"/>
+<text x="381.3" y="711.5" class="tag">Dart</text>
+<rect x="419.7" y="697" width="107.9" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="431.7" cy="707.5" r="4" fill="#06B6D4"/>
+<text x="440.7" y="711.5" class="tag">Tailwind CSS</text>
+<line x1="32" y1="733" x2="808" y2="733" stroke="#21262D"/>
+<text x="40" y="751" class="head">🤖 AI tooling</text>
+<text x="40" y="770" class="purpose">Making libraries easy for AI assistants to use correctly.</text>
+<rect x="40.0" y="782" width="101.2" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="52.0" cy="792.5" r="4" fill="#8B5CF6"/>
+<text x="61.0" y="796.5" class="tag">MCP servers</text>
+<rect x="148.2" y="782" width="145.5" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="160.2" cy="792.5" r="4" fill="#D97757"/>
+<text x="169.2" y="796.5" class="tag">Claude Code plugins</text>
+<rect x="300.7" y="782" width="72.4" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="312.7" cy="792.5" r="4" fill="#8B949E"/>
+<text x="321.7" y="796.5" class="tag">llms.txt</text>
+<rect x="380.1" y="782" width="68.7" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="392.1" cy="792.5" r="4" fill="#3776AB"/>
+<text x="401.1" y="796.5" class="tag">Python</text>
+<rect x="455.8" y="782" width="185.0" height="21" rx="10.5" fill="#161B22" stroke="#30363D"/>
+<circle cx="467.8" cy="792.5" r="4" fill="#8B949E"/>
+<text x="476.8" y="796.5" class="tag">Machine learning (studying)</text>
+</svg>
